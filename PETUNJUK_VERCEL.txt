@@ -1,0 +1,10 @@
+=====================================================
+PETUNJUK DEPLOYment VERCEL (Versi 2 - Input Tanggal)
+=====================================================
+
+1. Ekstrak file zip ini di komputer Anda.
+2. Upload berkas index.html, styles.css, dan script.js ke repositori GitHub Anda.
+3. Fitur Baru v2:
+   - Pengguna dapat memilih/mengubah Tanggal Transaksi secara manual saat menginput data.
+   - Tanggal default otomatis terisi tanggal hari ini.
+   - Data transaksi dan tanggal tersimpan aman di LocalStorage browser.
